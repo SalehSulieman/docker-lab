@@ -38,6 +38,7 @@ docker-lab/
 
 ## YAML
 
+```yaml
 version: "3.9"
 
 services:
@@ -48,6 +49,7 @@ services:
     ports:
       - "5000:5000"
     restart: unless-stopped
+```
 
 ---
 
